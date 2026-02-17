@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Moderna com Piscina | La Terra Imóveis</title>
+    <link rel="icon" type="image/png" href="../img/favicon.png">
+    <link rel="stylesheet" href="estilo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header class="topo">
+
+    <!-- LOGO -->
+    <div class="logo">
+        <img src="../../img/logo.png" alt="Logo">
+    </div>
+
+    <!-- TÍTULO CENTRAL -->
+    <h1 class="titulo-site">IMOBILIÁRIA LA TERRA</h1>
+
+    <!-- MENU -->
+    <nav class="menu">
+        <a href="../../index.html">Início</a>
+        <a href="#">Imóveis</a>
+        <a href="#">Contato</a>
+    </nav>
+
+</header>
+
+
+<div class="container">
+
+    <!-- GALERIA -->
+    <div class="galeria">
+        <img id="imagem-principal" src="fotocapa.png" alt="Casa Moderna">
+
+        <div class="miniaturas">
+            <img src="img1.png" onclick="trocarImagem(this)">
+            <img src="img2.png" onclick="trocarImagem(this)">
+            <img src="img3.png" onclick="trocarImagem(this)">
+            <img src="img4.png" onclick="trocarImagem(this)">
+            <img src="img5.png" onclick="trocarImagem(this)">
+            <img src="img6.png" onclick="trocarImagem(this)">
+            <img src="img7.png" onclick="trocarImagem(this)">
+            <img src="img8.png" onclick="trocarImagem(this)">
+            <img src="img9.png" onclick="trocarImagem(this)">
+            <img src="img10.png" onclick="trocarImagem(this)">
+            <img src="img11.png" onclick="trocarImagem(this)">
+            <img src="img12.png" onclick="trocarImagem(this)">
+        </div>
+    </div>
+
+    <!-- INFORMAÇÕES -->
+    <div class="info">
+        <h1>CASA RESIDENCIAL</h1>
+        <div class="localizacao">📍 Bairro Jardim Canadá</div>
+        <div class="preco">R$ 1.090.000</div>
+
+        <div class="caracteristicas">
+            <div>🛏 3 Quartos</div>
+            <div>🛁 3 Banheiros</div>
+            <div>🚗 6 Vagas</div>
+            <div>📐 200m²</div>
+            <div>🛏 1 Suíte</div>
+            <div>🛁 Chuveiro a gás</div>
+            <div>🛁 Armário no banheiro</div>
+        </div>
+
+        <div class="descricao">
+           Essa casa de madeira linda e espaçosa, encontra-se no Jardim Canadá,
+           um bairro em constante ascensão e valorização!
+           A casa possui uma sala ampla e arejada, ótima cozinha, 
+           3 quartos -sendo duas suites- alem de uma privilegiada área externa e garagem com 6 vagas.
+        </div>
+
+        <a class="btn-whatsapp" href="https://wa.me/5599999999999" target="_blank">
+            Falar no WhatsApp
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 La Terra Imóveis | Todos os direitos reservados
+</footer>
+
+<script>
+function trocarImagem(elemento) {
+    document.getElementById("imagem-principal").src = elemento.src;
+}
+</script>
+
+</body>
+</html>
